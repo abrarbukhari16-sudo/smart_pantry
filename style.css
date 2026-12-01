@@ -1,0 +1,84 @@
+body {
+   margin: 0;
+   padding: 0;
+   font-family: Arial, sans-serif;
+   background-color: #F7F7F1;
+   color: #527A60;
+}
+h1 {
+   text-align: center;
+   margin-top: 100px;
+}
+
+body {
+   margin: 0;
+   padding: 0;
+   font-family: Arial, sans-serif;
+   background-color: #F7F7F1;
+   color: #333;
+}
+.container {
+   width: 350px;
+   margin: 70px auto;
+   padding: 30px;
+   background-color: white;
+   border-radius: 15px;
+   box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+   text-align: center;
+}
+h1 {
+   color: #527A60;
+   font-size: 30px;
+}
+h2 {
+   color: #333;
+}
+p {
+   color: #777;
+}
+label {
+   display: block;
+   text-align: left;
+   margin-top: 15px;
+   margin-bottom: 7px;
+}
+input {
+   width: 100%;
+   padding: 11px;
+   border: 1px solid #ddd;
+   border-radius: 7px;
+   box-sizing: border-box;
+}
+button {
+   width: 100%;
+   padding: 12px;
+   margin-top: 20px;
+   background-color: #527A60;
+   color: white;
+   border: none;
+   border-radius: 7px;
+   cursor: pointer;
+   font-size: 16px;
+}
+button:hover {
+   background-color: #3F654C;
+}
+a {
+   color: #527A60;
+   text-decoration: none;
+}
+a:hover {
+   text-decoration: underline;
+}
+
+select {
+   width: 100%;
+   padding: 11px;
+   margin-top: 5px;
+   border: 1px solid #ddd;
+   border-radius: 7px;
+   background-color: white;
+}
+.container form {
+   text-align: left;
+}
